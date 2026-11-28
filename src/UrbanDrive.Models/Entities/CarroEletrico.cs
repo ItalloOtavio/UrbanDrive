@@ -1,4 +1,4 @@
-namespace UrbanDrive.Models.Entities;
+﻿namespace UrbanDrive.Models.Entities;
 
 public class CarroEletrico : Carro, IEletrico
 {
@@ -22,6 +22,7 @@ public class CarroEletrico : Carro, IEletrico
         : base(id, placa, modelo, valorBaseDiaria, quantidadePortas)
     {
         NivelBateria = nivelBateria;
+        ConfiguradorSistema.RegistrarVeiculoCriado();
     }
 
     public void Recarregar()

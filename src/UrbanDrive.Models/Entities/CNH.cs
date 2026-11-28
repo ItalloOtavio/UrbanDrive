@@ -1,3 +1,6 @@
+﻿using System.Runtime.CompilerServices;
+
+[assembly: InternalsVisibleTo("UrbanDrive.Tests")]
 
 namespace UrbanDrive.Models.Entities;
 
@@ -7,7 +10,7 @@ public class CNH
     public string Categoria { get; private set; }
     public DateTime DataValidade { get; private set; }
 
-    public CNH(string numero, string categoria, DateTime dataValidade)
+    internal CNH(string numero, string categoria, DateTime dataValidade)
     {
         if (string.IsNullOrWhiteSpace(numero))
         {
