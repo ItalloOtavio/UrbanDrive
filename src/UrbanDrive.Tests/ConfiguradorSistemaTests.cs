@@ -1,4 +1,4 @@
-using UrbanDrive.Models;
+﻿using UrbanDrive.Models;
 using UrbanDrive.Models.Entities;
 
 namespace UrbanDrive.Tests;
@@ -114,5 +114,35 @@ public class ConfiguradorSistemaTests
         {
             ConfiguradorSistema.TaxaSeguro = original;
         }
+    }
+
+    [Fact]
+    public void Contador_ComCarroPortasInvalidas_NaoAumenta()
+    {
+        int antes = ConfiguradorSistema.TotalVeiculosCriados;
+
+        Assert.Throws<ArgumentOutOfRangeException>(() => new Carro(1, "ABC1D23", "Onix", 150, 0));
+
+        Assert.Equal(antes, ConfiguradorSistema.TotalVeiculosCriados);
+    }
+
+    [Fact]
+    public void Contador_ComCarroEletricoBateriaInvalida_NaoAumenta()
+    {
+        int antes = ConfiguradorSistema.TotalVeiculosCriados;
+
+        Assert.Throws<ArgumentOutOfRangeException>(() => new CarroEletrico(1, "ABC1D23", "Dolphin", 220, 4, 150));
+
+        Assert.Equal(antes, ConfiguradorSistema.TotalVeiculosCriados);
+    }
+
+    [Fact]
+    public void Contador_ComPatineteAutonomiaInvalida_NaoAumenta()
+    {
+        int antes = ConfiguradorSistema.TotalVeiculosCriados;
+
+        Assert.Throws<ArgumentOutOfRangeException>(() => new Patinete(1, "PAT0001", "Xiaomi", 50, 0));
+
+        Assert.Equal(antes, ConfiguradorSistema.TotalVeiculosCriados);
     }
 }

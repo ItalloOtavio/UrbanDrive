@@ -1,4 +1,4 @@
-# Product Backlog — UrbanDrive
+﻿# Product Backlog — UrbanDrive
 
 Itens ordenados por prioridade (o primeiro da lista é o mais prioritário). A prioridade considera as dependências entre os itens e a ordem dos conteúdos de POO vistos nas aulas.
 
@@ -27,3 +27,7 @@ Itens ordenados por prioridade (o primeiro da lista é o mais prioritário). A p
 | Data | Alteração | Motivo |
 |---|---|---|
 | 30/10/2026 | Criação do backlog inicial | Planejamento da Sprint 1 |
+| 06/11/2026 | Conclusão dos itens PB01–PB04 e priorização da Sprint 2 | Encerramento da Sprint 1 e revisão de dependências de relacionamentos (`Motorista`, `CNH`, `Frota`, `Locacao`) |
+| 14/11/2026 | Conclusão dos itens PB05–PB08 e detalhamento da Sprint 3 | Encerramento da Sprint 2 e definição das regras polimórficas de `Carro` e `Patinete` (`sealed`) |
+| 21/11/2026 | Conclusão dos itens PB09–PB11 e inclusão de `CarroEletrico` no escopo de PB13 | Encerramento da Sprint 3 e refinamento da abstração de `Veiculo` e contratos `IEletrico` / `IImprimivel` |
+| 28/11/2026 | Conclusão dos itens PB12–PB15, refinamento de composição (`CNH` `internal`) e validação do contador | Encerramento da Sprint 4, consolidação dos testes finais e entrega da documentação |

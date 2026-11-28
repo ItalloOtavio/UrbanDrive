@@ -1,4 +1,4 @@
-using UrbanDrive.Models;
+﻿using UrbanDrive.Models;
 namespace UrbanDrive.Models.Entities;
 
 public abstract class Veiculo : IImprimivel
@@ -76,14 +76,12 @@ public abstract class Veiculo : IImprimivel
         Placa = placa;
         Modelo = modelo;
         ValorBaseDiaria = valorBaseDiaria;
-
-        ConfiguradorSistema.RegistrarVeiculoCriado();
     }
 
     // virtual: cada tipo de veiculo acrescenta ao relatorio as suas caracteristicas proprias
     public virtual string GerarRelatorio()
     {
-        return $"Modelo: {Modelo} | Placa: {Placa} | Diária: R$ {ValorBaseDiaria:F2}";
+        return $"Modelo: {Modelo} | Placa: {Placa} | DiÃ¡ria: R$ {ValorBaseDiaria:F2}";
     }
     public virtual double CalcularAluguel(int dias)
     {

@@ -1,4 +1,4 @@
-namespace UrbanDrive.Models.Entities;
+﻿namespace UrbanDrive.Models.Entities;
 
 public sealed class Patinete : Veiculo, IEletrico
 {
@@ -26,7 +26,7 @@ public sealed class Patinete : Veiculo, IEletrico
         {
             if (value < 0 || value > 100)
             {
-                throw new ArgumentOutOfRangeException(nameof(NivelBateria), "O nível da bateria deve estar entre 0 e 100.");
+                throw new ArgumentOutOfRangeException(nameof(NivelBateria), "O nÃ­vel da bateria deve estar entre 0 e 100.");
             }
 
             nivelBateria = value;
@@ -37,6 +37,7 @@ public sealed class Patinete : Veiculo, IEletrico
         : base(id, placa, modelo, valorBaseDiaria)
     {
         AutonomiaBateria = autonomiaBateria;
+        ConfiguradorSistema.RegistrarVeiculoCriado();
     }
 
     public void Recarregar()

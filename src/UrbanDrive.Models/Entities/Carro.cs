@@ -1,4 +1,4 @@
-namespace UrbanDrive.Models.Entities
+﻿namespace UrbanDrive.Models.Entities
 {
     public class Carro : Veiculo
     {
@@ -23,6 +23,11 @@ namespace UrbanDrive.Models.Entities
             : base(id, placa, modelo, valorBaseDiaria)
         {
             QuantidadePortas = quantidadePortas;
+
+            if (GetType() == typeof(Carro))
+            {
+                ConfiguradorSistema.RegistrarVeiculoCriado();
+            }
         }
 
         public override double CalcularAluguel(int dias)
@@ -35,6 +40,5 @@ namespace UrbanDrive.Models.Entities
         {
             return $"[Carro] {base.GerarRelatorio()} | Portas: {QuantidadePortas}";
         }
-        
     }
 }

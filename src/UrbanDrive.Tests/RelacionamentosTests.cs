@@ -1,4 +1,4 @@
-using System.Reflection;
+﻿using System.Reflection;
 using UrbanDrive.Models.Entities;
 
 namespace UrbanDrive.Tests;
@@ -315,5 +315,13 @@ public class RelacionamentosTests
 
         Assert.Null(frota.BuscarPorPlaca(placa!));
         Assert.False(frota.RemoverVeiculo(placa!));
+    }
+
+    [Fact]
+    public void CNH_NaoPossuiConstrutorPublico()
+    {
+        ConstructorInfo[] construtoresPublicos = typeof(CNH).GetConstructors(BindingFlags.Public | BindingFlags.Instance);
+
+        Assert.Empty(construtoresPublicos);
     }
 }
