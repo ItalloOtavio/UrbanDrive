@@ -26,19 +26,22 @@ public sealed class Patinete : Veiculo, IEletrico
         {
             if (value < 0 || value > 100)
             {
-                throw new ArgumentOutOfRangeException(nameof(NivelBateria), "O nÃ­vel da bateria deve estar entre 0 e 100.");
+                throw new ArgumentOutOfRangeException(nameof(NivelBateria), "O nível da bateria deve estar entre 0 e 100.");
             }
 
             nivelBateria = value;
         }
     }
 
-    public Patinete(int id, string placa, string modelo, double valorBaseDiaria, int autonomiaBateria)
-        : base(id, placa, modelo, valorBaseDiaria)
+    public Patinete(int id, string placa, string modelo, double valorBaseDiaria,
+    int autonomiaBateria, int nivelBateria = 100)
+    : base(id, placa, modelo, valorBaseDiaria)
     {
-        AutonomiaBateria = autonomiaBateria;
-        ConfiguradorSistema.RegistrarVeiculoCriado();
-    }
+    AutonomiaBateria = autonomiaBateria;
+    NivelBateria = nivelBateria;
+
+    ConfiguradorSistema.RegistrarVeiculoCriado();
+    }   
 
     public void Recarregar()
     {

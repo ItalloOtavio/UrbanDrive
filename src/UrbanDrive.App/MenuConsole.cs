@@ -146,9 +146,7 @@ public class MenuConsole
         {
             int autonomia = leitor.LerInteiro("Autonomia da bateria (km)");
             int bateria = leitor.LerInteiro("Nível da bateria (0 a 100)");
-            Patinete patinete = new Patinete(id, placa, modelo, diaria, autonomia);
-            patinete.NivelBateria = bateria;
-            veiculo = patinete;
+            veiculo = new Patinete(id, placa, modelo, diaria, autonomia, bateria);
         }
 
         if (!frota.AdicionarVeiculo(veiculo))
