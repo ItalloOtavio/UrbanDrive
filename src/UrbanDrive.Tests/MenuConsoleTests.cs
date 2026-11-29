@@ -135,4 +135,19 @@ public class MenuConsoleTests
         Assert.Contains("[ERRO] Taxa inválida", saida);
         Assert.Equal(25.0, ConfiguradorSistema.TaxaSeguro);
     }
+    [Theory]
+    [InlineData("101")]
+    [InlineData("-1")]
+    public void CadastrarPatinete_ComBateriaInvalida_NaoAumentaContador(string bateria)
+    {
+    int antes = ConfiguradorSistema.TotalVeiculosCriados;
+
+    string saida = ExecutarMenu(
+        "1", "3", "10", "PAT0010", "Teste", "40", "30", bateria,
+        "0");
+
+    Assert.Contains("[ERRO]", saida);
+    Assert.DoesNotContain("[OK] Veículo cadastrado na frota", saida);
+    Assert.Equal(antes + 4, ConfiguradorSistema.TotalVeiculosCriados);
+    }
 }
