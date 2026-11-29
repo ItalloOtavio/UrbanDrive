@@ -118,3 +118,7 @@ As tarefas são acompanhadas no quadro do projeto. Cada integrante desenvolve su
 - [Diagramas de classes](docs/diagramas/)
 - [Evidências dos testes e das demonstrações](docs/evidencias/)
 - [Relatório final](docs/relatorio-final.md)
+
+## Apresentação demonstrando o funcionamento do sistema
+
+- [Apresentação demonstrando o funcionamento do sistema](https://youtu.be/ycpXCT_shQA)
