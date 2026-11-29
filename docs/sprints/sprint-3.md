@@ -68,6 +68,7 @@ O [quadro de tarefas](../evidencias/sprint-3/quadro-tarefas.png) registra 7 de 7
 - [Testes dos comportamentos especializados — PR #89](https://github.com/ItalloOtavio/UrbanDrive/pull/89)
 - [Casos de teste em HerancaPolimorfismoTests.cs](../../src/UrbanDrive.Tests/HerancaPolimorfismoTests.cs)
 - [Diagrama da Sprint 3](../diagramas/Diagrama%20Sprint%203.png)
+- [Resultado dos testes de herança e polimorfismo — 10 aprovados, 0 falhas](../evidencias/sprint-3/resultado-testes.txt)
 
 ## H. Retrospectiva
 
