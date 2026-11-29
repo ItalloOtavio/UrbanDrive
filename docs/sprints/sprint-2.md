@@ -66,6 +66,7 @@ O [quadro de tarefas](../evidencias/sprint-2/quadro-tarefas.png) registra 8 de 8
 - [Casos de teste em RelacionamentosTests.cs](../../src/UrbanDrive.Tests/RelacionamentosTests.cs)
 - [Casos de teste em ConfiguradorSistemaTests.cs](../../src/UrbanDrive.Tests/ConfiguradorSistemaTests.cs)
 - [Diagrama da Sprint 2](../diagramas/Diagrama%20Sprint%202.png)
+- [Resultado dos testes de relacionamentos e configuração — 44 aprovados, 0 falhas](../evidencias/sprint-2/resultado-testes.txt)
 
 ## H. Retrospectiva
 
